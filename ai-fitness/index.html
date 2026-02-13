@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>AI-Fitness | Intelligent Wellness</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    :root {
+      color-scheme: light;
+      --bg: #030712;
+      --card: rgba(255, 255, 255, 0.08);
+      --accent: #50e3c2;
+      --text: #f5f7fb;
+      --muted: rgba(245, 247, 251, 0.8);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Inter", "Space Grotesk", system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+    }
+
+    img {
+      max-width: 100%;
+      border-radius: 18px;
+    }
+
+    .page {
+      width: min(1200px, 100%);
+      margin: 0 auto;
+      padding: 3rem 1.25rem 4rem;
+    }
+
+    header {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .hero-title {
+      font-family: "Space Grotesk", sans-serif;
+      font-size: clamp(2.5rem, 4vw, 4rem);
+      margin: 0 0 1rem;
+      line-height: 1.1;
+    }
+
+    .hero-title span {
+      color: var(--accent);
+    }
+
+    .lead {
+      color: var(--muted);
+      margin-bottom: 1.5rem;
+      line-height: 1.6;
+    }
+
+    .cta-row {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      border: none;
+      padding: 0.95rem 1.75rem;
+      border-radius: 999px;
+      font-size: 1rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #50e3c2, #18a4d4);
+      color: #020617;
+      box-shadow: 0 15px 30px rgba(80, 227, 194, 0.3);
+    }
+
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid rgba(255, 255, 255, 0.35);
+    }
+
+    .btn:hover {
+      transform: translateY(-2px);
+    }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 1rem;
+      margin: 2rem 0;
+    }
+
+    .stat {
+      background: rgba(255, 255, 255, 0.03);
+      padding: 1.25rem;
+      border-radius: 1rem;
+      border: 1px solid rgba(255, 255, 255, 0.06);
+    }
+
+    .stat strong {
+      font-size: 1.9rem;
+      display: block;
+    }
+
+    section {
+      margin-top: 3rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+    }
+
+    .card {
+      background: var(--card);
+      padding: 1.7rem;
+      border-radius: 1.25rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+    }
+
+    .card h3 {
+      margin: 0 0 0.75rem;
+      font-size: 1.35rem;
+    }
+
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      line-height: 1.5;
+    }
+
+    .image-panel {
+      border-radius: 1.5rem;
+      overflow: hidden;
+    }
+
+    .testimonials {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .testimonial {
+      padding: 1.5rem;
+      border-radius: 1.25rem;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      background: rgba(255, 255, 255, 0.02);
+    }
+
+    .testimonial strong {
+      display: block;
+      margin-bottom: 0.35rem;
+    }
+
+    footer {
+      margin-top: 4rem;
+      padding-bottom: 2rem;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <p style="text-transform: uppercase; letter-spacing: 0.4em; font-size: 0.8rem; color: var(--accent); margin: 0 0 1rem;">AI-Fitness</p>
+        <h1 class="hero-title">
+          Precision coaching powered by<br />
+          <span>Artificial Intelligence</span>
+        </h1>
+        <p class="lead">
+          Tailored training plans, real-time posture guidance, and data-rich progress tracking so you can stay
+          limber, strong, and confident every single day.
+        </p>
+        <div class="cta-row">
+          <button class="btn btn-primary">Start a Free Plan</button>
+          <button class="btn btn-secondary">Watch Guided Tour</button>
+        </div>
+        <div class="stat-grid">
+          <div class="stat">
+            <strong>47k+</strong>
+            personalized programs created
+          </div>
+          <div class="stat">
+            <strong>98%</strong>
+            users report stronger posture
+          </div>
+          <div class="stat">
+            <strong>24/7</strong>
+            AI support & smart feedback
+          </div>
+        </div>
+      </div>
+      <div class="image-panel">
+        <img
+          src="https://images.unsplash.com/photo-1554344057-7b89a37c7c53?auto=format&fit=crop&w=900&q=80"
+          alt="Athlete training"
+        />
+      </div>
+    </header>
+
+    <section>
+      <div class="grid">
+        <div class="card">
+          <h3>Smart workouts that evolve</h3>
+          <p>
+            Our adaptive engine recalibrates your daily goals based on performance metrics, energy levels, and
+            recovery insights to keep progress consistent without overtraining.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Biomechanics monitoring</h3>
+          <p>
+            Computer vision and sensor fusion highlight inefficiencies in your form, reducing injury risk while
+            optimizing the muscle groups you target most.
+          </p>
+        </div>
+        <div class="card">
+          <h3>Nutrition synergies</h3>
+          <p>
+            Integrated meal planning syncs calories and macros with your workout trends, letting you fuel gains
+            sustainably through smarter choices.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="grid">
+        <div class="image-panel">
+          <img
+            src="https://images.unsplash.com/photo-1514996937319-344454492b37?auto=format&fit=crop&w=900&q=80"
+            alt="Health tracking"
+          />
+        </div>
+        <div class="card" style="background: rgba(5, 12, 24, 0.65);">
+          <h3>Human expertise meets AI clarity</h3>
+          <p>
+            Licensed coaches review weekly analytics to bring empathetic guidance, while AI handles the repetitive
+            scanning and pattern recognition—saving you time while keeping accountability honest.
+          </p>
+          <div class="testimonials">
+            <div class="testimonial">
+              <strong>Ori, Cycling Coach</strong>
+              “AI-Fitness surfaces data I can act on before athletes hit fatigue. The visualization charts are a dream
+              for our team.”
+            </div>
+            <div class="testimonial">
+              <strong>Leena, Wellness Director</strong>
+              “The layered insights help me double-check form cues without staring at a screen.”
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="card">
+        <h3>Ready to elevate your routine?</h3>
+        <p>
+          Join AI-Fitness for a complimentary assessment, and we’ll map a 30-day personalized sprint that harmonizes
+          movement, recovery, and mindset.
+        </p>
+        <div class="cta-row" style="margin-top: 1.5rem;">
+          <button class="btn btn-primary">Claim Your Assessment</button>
+          <button class="btn btn-secondary">See Sample Dashboard</button>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      © <span id="year"></span> AI-Fitness · Crafted for people who take health seriously
+    </footer>
+  </div>
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
